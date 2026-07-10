@@ -1,0 +1,31 @@
+
+<div class="plot-container">
+    <h2>Events Over Time</h2>
+    <img src="data:image/png;base64,{{ time_plot }}" alt="Events Over Time">
+    <a href="{{ url_for('download_time') }}" class="download-btn">Download Time Plot</a>
+</div>
+
+<div class="plot-container">
+    <h2>Level Distribution</h2>
+    <img src="data:image/png;base64,{{ level_plot }}" alt="Level Distribution">
+    <a href="{{ url_for('download_level') }}" class="download-btn">Download Level Plot</a>
+</div>
+
+<div class="plot-container">
+    <h2>Event Code Distribution</h2>
+    <img src="data:image/png;base64,{{ event_plot }}" alt="Event Code Distribution">
+    <a href="{{ url_for('download_event') }}" class="download-btn">Download Event Plot</a>
+</div>
+
+<style>
+    .download-btn {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 8px 20px;
+        background: green;
+        color: white;
+        border-radius: 4px;
+        
+    }
+
+</style>

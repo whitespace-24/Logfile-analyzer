@@ -1,0 +1,25 @@
+th, td {
+    padding: 8px 12px;
+    border: 1px solid;
+    text-align: left;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+.filter_secn {
+    margin: 20px 0;
+}
+.butn{
+    margin-top: 25px; 
+    background-color: chartreuse; 
+    padding: 20px 10px; 
+    display: inline-block; 
+    border-radius: 5px;
+}
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color:blanchedalmond;
+}

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='fnf.css') }}">
+</head>
+<body>
+ <img src="{{ url_for('static', filename='sad.png') }}" alt="SAD_IMG" class="errimg">
+
+    <h1>ERROR 101</h1>
+    <h1>Invalid log file</h1><br>
+    <br>
+    <form action="/">
+    <button class="butn">Upload Again</button>
+    </form>
+
+</body>
+</html>

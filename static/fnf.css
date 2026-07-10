@@ -1,0 +1,30 @@
+
+body {
+    background-color:white; 
+    justify-content: center;
+    align-items: center;
+}
+
+.errimg {
+    width: 460px;
+    height: 300px;
+    margin-left: 550px; 
+}
+
+ h1 {
+    color:rgb(56, 56, 56); 
+    margin: 0;
+    font-size: 50px;
+    text-align:center;
+    }
+.butn {
+    background-color: #86d578;
+    color: rgb(133, 1, 1);
+    padding: 20px 40px;
+    font-size: 25px;
+    text-align: center;
+    margin-left: 640px;
+}
+
+
+

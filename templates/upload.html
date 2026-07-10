@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>uploadpage</title>
+</head>
+<body>
+    <h1 id="titl">Log file analyzer</h1>
+    <h2> < Upload your log file></h2>
+    <br>
+    <div class="submitt">
+    <form action="/upload" enctype="multipart/form-data" method="post">
+        <input type="file" id="rawfile" name="logfile" class="filebtn">
+        <br>
+        <br>
+        <button type="submit" class="submitbtn">Submit</button>
+        </form>
+    </div>
+</body>
+<style>
+    h1 { text-align: center;
+        color: navy;
+        font-size: 60px; 
+    }
+    h2 {
+        text-align: center;
+        color: darkgreen;
+        font-size: 35px;
+    }
+    body {
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        background-color: bisque;
+    }
+    .submitt {
+    text-align: center;   
+    margin-top: 50px;
+}
+   .filebtn{
+    align-content: center;
+    font-size: 37px;
+    padding: 40px;
+    background-color:beige ;
+    color: brown;
+   } 
+   .submitbtn{
+    font-size: 30px;
+    padding: 25px;
+    color:navy;
+   }
+</style>
+    
+        
+    
+</html>

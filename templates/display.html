@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table_Page</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='display.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1 style="text-align: center;">Structured Csv</h1>
+        <div class="filter_secn">
+            <form method="POST" action="/filter">
+            <label for="start-date">From Date and Time:</label>
+            <input type="datetime-local" id="start-date" name="start-date">
+            <label for="end-date">To Date and Time:</label>
+            <input type="datetime-local" id="end-date" name="end-date">
+            <button type ="submit" style="background-color: chartreuse; padding: 20px 10px; display: inline-block; border-radius: 5px;"> Filter</button>
+        </form>
+        </div>
+        <div style="height: 400px; overflow-y: scroll; border: 1px solid;">
+            <table id="table" >
+                <thead>
+                </thead>
+                <tbody>
+                    {% for row in data %}
+                    <tr>
+                        <td>{{ row[0] }}</td>
+                        <td>{{ row[1] }}</td>
+                        <td>{{ row[2] }}</td>
+                        <td>{{ row[3] }}</td>
+                        <td>{{ row[4] }}</td>
+                        <td>{{ row[5] }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        <div style="text-align: center;">
+            <a href="/plots" class="butn">View Plots</a>
+            <a href="{{ url_for('download_filtered') }}" class="butn">Download Filtered CSV</a>
+            <a href="/entire_download" class="butn" >Download CSV</a>   
+        </div>
+    </div>
+      
+
+    
+</body>
+</html>
